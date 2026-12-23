@@ -1,5 +1,5 @@
 {
-  "version": "2.4.5",
-  "url": "https://github.com/dzbox21/vfs-pro-updates/releases/download/v2.4.5/VFS_PRO.exe",
-  "notes": "VFS PRO v2.4.5 - Fixed login refresh loop + Fast Calendar + Smart Month Jump + No Restore Popup + Waitlist Checkbox"
+  "version": "2.4.6",
+  "url": "https://github.com/dzbox21/vfs-pro-updates/releases/download/v2.4.6/VFS_PRO.exe",
+  "notes": "VFS PRO v2.4.6 - Adaptive 429 Guard (Retry-After + Jitter + 1055/530 Protection) + Fast Calendar + Smart Month Jump + Waitlist Checkbox"
 }
