@@ -1,5 +1,5 @@
 {
-  "version": "2.4.6",
-  "url": "https://github.com/dzbox21/vfs-pro-updates/releases/download/v2.4.6/VFS_PRO.exe",
-  "notes": "VFS PRO v2.4.6 - Adaptive 429 Guard (Retry-After + Jitter + 1055/530 Protection) + Fast Calendar + Smart Month Jump + Waitlist Checkbox"
+  "version": "2.4.7",
+  "url": "https://github.com/dzbox21/vfs-pro-updates/releases/download/v2.4.7/VFS_PRO.exe",
+  "notes": "VFS PRO v2.4.7 - Auto Email Rotation Fix (on login error / 429) + Adaptive 429 Guard + Fast Calendar + Smart Month Jump + Waitlist Checkbox"
 }
